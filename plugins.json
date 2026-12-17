@@ -425,9 +425,9 @@
       "description": "流媒体剧场与极简指挥台风格的 ANI-RSS 第三方 WebUI 插件，内置今日放送、海报环境光、抽屉详情与 ⌘K 全局命令面板。",
       "owner": "wushuo894",
       "repo": "ani-rss-webui-prism",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "filename": "ani-rss-webui-prism.jar",
-      "minVersion": "4.0.0",
+      "minVersion": "4.0.7",
       "type": "webui",
       "homepage": "https://github.com/wushuo894/ani-rss-webui-prism",
       "tags": [
