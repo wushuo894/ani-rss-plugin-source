@@ -74,6 +74,23 @@
       ]
     },
     {
+      "id": "ani-rss-plugin-hardlink",
+      "name": "硬链接入库",
+      "author": "wushuo894",
+      "description": "下载完成后将订阅的视频和字幕硬链接到媒体库，保留原下载文件以便继续做种。",
+      "owner": "wushuo894",
+      "repo": "ani-rss-plugin",
+      "version": "1.0.0",
+      "filename": "ani-rss-plugin-hardlink.jar",
+      "minVersion": "4.1.0",
+      "type": "notification",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "tags": [
+        "通知",
+        "官方"
+      ]
+    },
+    {
       "id": "ani-rss-plugin-gopeed",
       "name": "Gopeed",
       "author": "wushuo894",
