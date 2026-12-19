@@ -7,6 +7,57 @@
   ],
   "plugins": [
     {
+      "id": "ani-rss-plugin-shell",
+      "name": "执行外部程序",
+      "author": "wushuo894",
+      "description": "在通知触发时执行本地命令，支持通知模板变量和进程运行时限。",
+      "owner": "wushuo894",
+      "repo": "ani-rss-plugin",
+      "version": "1.0.0",
+      "filename": "ani-rss-plugin-shell.jar",
+      "minVersion": "4.1.0",
+      "type": "notification",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "tags": [
+        "通知",
+        "官方"
+      ]
+    },
+    {
+      "id": "ani-rss-plugin-file-move",
+      "name": "文件移动",
+      "author": "wushuo894",
+      "description": "下载完成后移动或复制文件，支持剧场版路径和删除目标位置的旧同集文件。",
+      "owner": "wushuo894",
+      "repo": "ani-rss-plugin",
+      "version": "1.0.0",
+      "filename": "ani-rss-plugin-file-move.jar",
+      "minVersion": "4.1.0",
+      "type": "notification",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "tags": [
+        "通知",
+        "官方"
+      ]
+    },
+    {
+      "id": "ani-rss-plugin-openlist-upload",
+      "name": "OpenList 上传",
+      "author": "wushuo894",
+      "description": "下载完成后将文件上传到 OpenList，支持番剧和剧场版路径、洗版及上传后清理。",
+      "owner": "wushuo894",
+      "repo": "ani-rss-plugin",
+      "version": "1.0.0",
+      "filename": "ani-rss-plugin-openlist-upload.jar",
+      "minVersion": "4.1.0",
+      "type": "notification",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "tags": [
+        "通知",
+        "官方"
+      ]
+    },
+    {
       "id": "ani-rss-plugin-gopeed",
       "name": "Gopeed",
       "author": "wushuo894",
