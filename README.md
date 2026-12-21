@@ -29,7 +29,7 @@ ani-rss-plugin-source/
       "author": "wushuo894",
       "description": "Gopeed（够快下载器）下载器插件，支持 Basic Auth 与 X-Api-Token 鉴权。",
       "owner": "wushuo894",
-      "repo": "ani-rss-plugin",
+      "repo": "ani-rss-plugins",
       "version": "1.0.0",
       "filename": "ani-rss-plugin-gopeed.jar",
       "minVersion": "4.0.0",
