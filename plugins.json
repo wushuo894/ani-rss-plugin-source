@@ -33,7 +33,7 @@
       "filename": "ani-rss-plugin-shell.jar",
       "minVersion": "4.1.0",
       "type": "notification",
-      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugins",
       "tags": [
         "通知",
         "官方"
@@ -50,7 +50,7 @@
       "filename": "ani-rss-plugin-file-move.jar",
       "minVersion": "4.1.0",
       "type": "notification",
-      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugins",
       "tags": [
         "通知",
         "官方"
@@ -67,7 +67,7 @@
       "filename": "ani-rss-plugin-openlist-upload.jar",
       "minVersion": "4.1.0",
       "type": "notification",
-      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugins",
       "tags": [
         "通知",
         "官方"
@@ -84,7 +84,7 @@
       "filename": "ani-rss-plugin-hardlink.jar",
       "minVersion": "4.1.0",
       "type": "notification",
-      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugins",
       "tags": [
         "通知",
         "官方"
@@ -101,7 +101,7 @@
       "filename": "ani-rss-plugin-gopeed.jar",
       "minVersion": "4.0.3",
       "type": "download",
-      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugins",
       "tags": [
         "下载器",
         "官方"
@@ -118,7 +118,7 @@
       "filename": "ani-rss-plugin-feishu.jar",
       "minVersion": "4.0.0",
       "type": "notification",
-      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugins",
       "tags": [
         "通知",
         "官方"
@@ -135,7 +135,7 @@
       "filename": "ani-rss-plugin-plex.jar",
       "minVersion": "4.0.0",
       "type": "notification",
-      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugins",
       "tags": [
         "通知",
         "官方"
@@ -152,7 +152,7 @@
       "filename": "ani-rss-plugin-deluge.jar",
       "minVersion": "4.0.3",
       "type": "download",
-      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugins",
       "tags": [
         "下载器",
         "官方"
@@ -169,7 +169,7 @@
       "filename": "ani-rss-plugin-wecom.jar",
       "minVersion": "4.0.0",
       "type": "notification",
-      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugins",
       "tags": [
         "通知",
         "官方"
@@ -186,7 +186,7 @@
       "filename": "ani-rss-plugin-dingtalk.jar",
       "minVersion": "4.0.0",
       "type": "notification",
-      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugins",
       "tags": [
         "通知",
         "官方"
@@ -203,7 +203,7 @@
       "filename": "ani-rss-plugin-discord.jar",
       "minVersion": "4.0.0",
       "type": "notification",
-      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugins",
       "tags": [
         "通知",
         "官方"
@@ -220,7 +220,7 @@
       "filename": "ani-rss-plugin-ntfy.jar",
       "minVersion": "4.0.0",
       "type": "notification",
-      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugins",
       "tags": [
         "通知",
         "官方"
@@ -237,7 +237,7 @@
       "filename": "ani-rss-plugin-gotify.jar",
       "minVersion": "4.0.0",
       "type": "notification",
-      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugins",
       "tags": [
         "通知",
         "官方"
@@ -254,7 +254,7 @@
       "filename": "ani-rss-plugin-pushplus.jar",
       "minVersion": "4.0.0",
       "type": "notification",
-      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugins",
       "tags": [
         "通知",
         "官方"
@@ -271,7 +271,7 @@
       "filename": "ani-rss-plugin-serverchan-max.jar",
       "minVersion": "4.0.0",
       "type": "notification",
-      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugins",
       "tags": [
         "通知",
         "官方"
@@ -288,7 +288,7 @@
       "filename": "ani-rss-plugin-desktop.jar",
       "minVersion": "4.0.0",
       "type": "notification",
-      "homepage": "https://github.com/wushuo894/ani-rss-plugin",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugins",
       "tags": [
         "通知",
         "官方"
