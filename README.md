@@ -1,4 +1,4 @@
-# ANI-RSS Plugin Source
+# ani-rss-plugins-sources
 
 `ani-rss` 官方与社区插件源索引仓库，提供统一的 `plugins.json` 清单供 `ani-rss` 检索、校验最低版本以及通过 GitHub Release 拉取与更新插件。
 
