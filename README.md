@@ -21,7 +21,7 @@ ani-rss-plugins-sources/
 
 ```json
 {
-  "tags": ["下载器", "WebUI", "通知", "官方"],
+  "tags": ["下载器", "WebUI", "播放器", "通知", "官方"],
   "plugins": [
     {
       "id": "ani-rss-plugin-gopeed",
@@ -52,7 +52,7 @@ ani-rss-plugins-sources/
 | `version` | 是 | 插件当前最新版本号（如 `1.0.0`，用于与本地已安装版本直接对比判断是否有更新） |
 | `filename` | 是 | GitHub Release 附件文件名，必须以 `.jar` 结尾且与发布产物完全同名 |
 | `minVersion` | 是 | 要求的最低 `ani-rss` 版本（如 `4.0.0`） |
-| `type` | 是 | 插件类型，可选 `download`（下载器）、`webui`（WebUI）、`notification`（通知） |
+| `type` | 是 | 插件类型，可选 `download`（下载器）、`webui`（WebUI）、`player`（播放器）、`notification`（通知） |
 | `homepage` | 否 | 插件主页或文档链接 |
 | `tags` | 是 | 分类标签列表，需在顶层 `tags` 中声明 |
 
@@ -63,6 +63,7 @@ ani-rss-plugins-sources/
 | `download` | 下载器插件 | 实现 `BaseDownload` 并标注 `@Component`，`plugin.json` 中设置 `"type": "download"` |
 | `notification` | 通知插件 | 实现 `BaseNotification` 并标注 `@Component`，`plugin.json` 中设置 `"type": "notification"` 并可通过 `params.fields` 声明配置表单 |
 | `webui` | WebUI 插件 | 前端构建产物位于 `META-INF/resources/`，`plugin.json` 中设置 `"type": "webui"`（同一时间仅生效一个 WebUI 插件，安装新插件会自动替换旧插件） |
+| `player` | 播放器插件 | 静态构建产物位于 `META-INF/resources/player/`（提供 `ani-player.js` 注册 `<ani-player>`），`plugin.json` 中设置 `"type": "player"` |
 
 ## 提交第三方插件
 
