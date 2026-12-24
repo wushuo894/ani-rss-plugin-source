@@ -2,6 +2,7 @@
   "tags": [
     "下载器",
     "WebUI",
+    "播放器",
     "通知",
     "官方"
   ],
@@ -20,6 +21,23 @@
       "homepage": "https://github.com/wushuo894/ani-rss-webui-prism",
       "tags": [
         "WebUI"
+      ]
+    },
+    {
+      "id": "ani-rss-plugin-player-movi",
+      "name": "Movi 在线播放器",
+      "author": "wushuo894",
+      "description": "基于 movi-player 与 libass (jassub) 的网页在线播放器插件，内置思源黑体 CJK 字体，支持 MKV / HEVC / ASS 双语与特效字幕离线直接渲染。",
+      "owner": "wushuo894",
+      "repo": "ani-rss-plugins",
+      "version": "1.0.0",
+      "filename": "ani-rss-plugin-player-movi.jar",
+      "minVersion": "4.1.4",
+      "type": "player",
+      "homepage": "https://github.com/wushuo894/ani-rss-plugins",
+      "tags": [
+        "播放器",
+        "官方"
       ]
     },
     {
@@ -63,7 +81,7 @@
       "description": "下载完成后将文件上传到 OpenList，支持番剧和剧场版路径、洗版及上传后清理。",
       "owner": "wushuo894",
       "repo": "ani-rss-plugins",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "filename": "ani-rss-plugin-openlist-upload.jar",
       "minVersion": "4.1.0",
       "type": "notification",
